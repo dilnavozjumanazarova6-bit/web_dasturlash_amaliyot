@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ob-havo | Mening blogim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Mening blogim</h1>
+
+  <nav>
+    <a href="index.html">Bosh sahifa</a>
+    <a href="katalog.html">Maqolalar</a>
+    <a href="batafsil.html">Batafsil</a>
+    <a href="aloqa.html">Aloqa</a>
+    <a href="api-sahifa.html">Ob-havo</a>
+    <button id="rejim" type="button">Tungi rejim</button>
+  </nav>
+  <main>
+    <h2>Sayohat oldidan ob-havo</h2>
+    <form id="obhavo">
+      <input id="shahar" placeholder="Masalan: Khiva">
+      <button type="submit">Qidirish</button>
+    </form>
+    <p id="holat"></p>
+    <div id="natija"></div>
+  </main>
+
+  <script src="js/ui.js"></script>
+  <script src="js/tashqi-api.js"></script>
+</body>
+</html>
