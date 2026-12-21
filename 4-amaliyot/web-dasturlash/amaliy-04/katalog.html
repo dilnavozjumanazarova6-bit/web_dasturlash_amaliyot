@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maqolalar | Mening blogim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Mening blogim</h1>
+
+  <nav>
+    <a href="index.html">Bosh sahifa</a>
+    <a href="katalog.html">Maqolalar</a>
+    <a href="batafsil.html">Batafsil</a>
+    <a href="aloqa.html">Aloqa</a>
+    <button id="rejim" type="button">Tungi rejim</button>
+  </nav>
+  <main>
+    <h1>Maqolalar</h1>
+    <div class="boshqaruv">
+      <input type="search" id="qidiruv" placeholder="Sarlavha bo‘yicha qidirish">
+      <select id="kategoriya">
+        <option value="hammasi">Barcha kategoriyalar</option>
+      </select>
+      <select id="saralash">
+        <option value="yoq">Saralanmagan</option>
+        <option value="osish">Ko‘rishlar: kamdan ko‘pga</option>
+        <option value="kamayish">Ko‘rishlar: ko‘pdan kamga</option>
+        <option value="alifbo">Alifbo bo‘yicha</option>
+      </select>
+    </div>
+    <p>Ko‘rsatilmoqda: <b id="soni"></b></p>
+    <p id="topilmadi" hidden>Hech narsa topilmadi</p>
+    <div id="konteyner"></div>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-oyna">
+      <button id="yopish" type="button" aria-label="Yopish">×</button>
+      <img id="modal-rasm" src="rasmlar/1.svg" alt="">
+      <h2 id="modal-nom"></h2>
+      <p id="modal-info"></p>
+      <p id="modal-matn"></p>
+    </div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/katalog.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

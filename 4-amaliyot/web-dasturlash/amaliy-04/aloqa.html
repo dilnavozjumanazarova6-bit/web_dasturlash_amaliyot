@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa | Mening blogim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Mening blogim</h1>
+
+  <nav>
+    <a href="index.html">Bosh sahifa</a>
+    <a href="katalog.html">Maqolalar</a>
+    <a href="batafsil.html">Batafsil</a>
+    <a href="aloqa.html">Aloqa</a>
+    <button id="rejim" type="button">Tungi rejim</button>
+  </nav>
+  <main>
+    <h1>Menga yozing</h1>
+    <form id="forma" novalidate>
+      <label for="ism">Ism</label>
+      <input type="text" id="ism">
+      <small id="ism-xato"></small>
+
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <small id="email-xato"></small>
+
+      <label for="telefon">Telefon</label>
+      <input type="tel" id="telefon" placeholder="+998901234567">
+      <small id="telefon-xato"></small>
+
+      <label for="xabar">Xabar</label>
+      <textarea id="xabar" rows="5"></textarea>
+      <small id="xabar-xato"></small>
+
+      <button type="submit">Yuborish</button>
+      <p id="muvaffaqiyat" hidden>Xabaringiz yuborildi!</p>
+    </form>
+  </main>
+  <script src="js/ui.js"></script>
+</body>
+</html>
